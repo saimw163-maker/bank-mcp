@@ -1,5 +1,8 @@
 # bank-mcp
 
+[![CI](https://github.com/saimw163-maker/bank-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/saimw163-maker/bank-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 MCP-сервер ([Model Context Protocol](https://modelcontextprotocol.io)) с официальными курсами валют ЦБ РФ. Даёт AI-клиентам (Claude Desktop, Cursor и другие MCP-совместимые инструменты) актуальные курсы валют через пять инструментов.
 
 ## Инструменты
