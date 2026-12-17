@@ -1,0 +1,18 @@
+build/
+.gradle/
+.gradle-home/
+.idea/
+*.iml
+*.log
+out/
+cbr_cache/
+
+# macOS
+.DS_Store
+
+# Локальные кэши инструментов
+.kotlin/
+.openclaude/
+
+# Локальная конфигурация MCP-клиента с машинно-зависимыми путями
+mcp.json
